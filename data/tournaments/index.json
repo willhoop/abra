@@ -80,6 +80,14 @@
    "players": 652,
    "regulation_label": "M-C",
    "classified": "2026-11-24"
+  },
+  "limitless:451": {
+   "url": "https://limitlessvgc.com/tournaments/451",
+   "name": "Regional Stuttgart",
+   "start": "2026-11-28",
+   "players": 982,
+   "regulation_label": "M-C",
+   "classified": "2026-12-02"
   }
  }
 }
