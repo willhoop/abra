@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-25T22:24:48.887Z",
+ "generated": "2026-12-11T22:21:48.057Z",
  "mode": "scheduled",
  "detection": {
-  "generated": "2026-11-25T22:24:48.886Z",
+  "generated": "2026-12-11T22:21:48.055Z",
   "authorities": {
    "live": {
     "url": "https://play.pokemonshowdown.com/data/formats.js",
     "reached": true,
-    "formats_listed": 350,
-    "vgc_reg_rows": 4
+    "formats_listed": 349,
+    "vgc_reg_rows": 6
    },
    "dex": {
     "path": null,
@@ -18,7 +18,7 @@
    },
    "replays": {
     "url": "https://replay.pokemonshowdown.com/search.json?page=1",
-    "sample": 51
+    "reached": false
    },
    "replay_search": {
     "url": "https://replay.pokemonshowdown.com/search.json?format=<id>",
@@ -30,10 +30,7 @@
      "gen9championsvgc2026regme",
      "gen9championsvgc2026regmebo3"
     ],
-    "hits": [
-     "gen9championsvgc2026regmc",
-     "gen9championsvgc2026regmcbo3"
-    ],
+    "hits": [],
     "vgc_reg_rows": 0
    }
   },
@@ -44,14 +41,14 @@
    "gen9championsvgc2026regmbbo3"
   ],
   "counters": {
-   "vgc_regulation_formats_detected": 4,
+   "vgc_regulation_formats_detected": 6,
    "known": 2,
-   "unknown": 2,
-   "candidates": 2,
+   "unknown": 4,
+   "candidates": 4,
    "superseded": 0,
-   "collectable_not_simulatable": 4,
+   "collectable_not_simulatable": 6,
    "replay_only": 0,
-   "problems": 1
+   "problems": 8
   },
   "formats": [
    {
@@ -74,7 +71,7 @@
     "known": true,
     "later_than_active": false,
     "classification": "known",
-    "recent_replays": 0,
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    },
@@ -99,7 +96,7 @@
     "known": true,
     "later_than_active": false,
     "classification": "known",
-    "recent_replays": 0,
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    },
@@ -123,7 +120,7 @@
     "known": false,
     "later_than_active": true,
     "classification": "candidate",
-    "recent_replays": 11,
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    },
@@ -148,7 +145,56 @@
     "known": false,
     "later_than_active": true,
     "classification": "candidate",
-    "recent_replays": 4,
+    "recent_replays": null,
+    "simulatable": false,
+    "collectable": true
+   },
+   {
+    "name": "[Gen 9 Champions] VGC 2026 Reg M-D",
+    "seen_in": [
+     "live"
+    ],
+    "ruleset": [
+     "Flat Rules",
+     "VGC Timer",
+     "Open Team Sheets"
+    ],
+    "id": "gen9championsvgc2026regmd",
+    "gen": 9,
+    "year": 2026,
+    "token": "md",
+    "bo3": false,
+    "bo3_source": "ruleset",
+    "open_team_sheets": "optional",
+    "known": false,
+    "later_than_active": true,
+    "classification": "candidate",
+    "recent_replays": null,
+    "simulatable": false,
+    "collectable": true
+   },
+   {
+    "name": "[Gen 9 Champions] VGC 2026 Reg M-D (Bo3)",
+    "seen_in": [
+     "live"
+    ],
+    "ruleset": [
+     "Flat Rules",
+     "VGC Timer",
+     "Force Open Team Sheets",
+     "Best of = 3"
+    ],
+    "id": "gen9championsvgc2026regmdbo3",
+    "gen": 9,
+    "year": 2026,
+    "token": "md",
+    "bo3": true,
+    "bo3_source": "ruleset",
+    "open_team_sheets": "forced",
+    "known": false,
+    "later_than_active": true,
+    "classification": "candidate",
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    }
@@ -174,7 +220,7 @@
     "known": false,
     "later_than_active": true,
     "classification": "candidate",
-    "recent_replays": 11,
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    },
@@ -199,68 +245,163 @@
     "known": false,
     "later_than_active": true,
     "classification": "candidate",
-    "recent_replays": 4,
+    "recent_replays": null,
+    "simulatable": false,
+    "collectable": true
+   },
+   {
+    "name": "[Gen 9 Champions] VGC 2026 Reg M-D",
+    "seen_in": [
+     "live"
+    ],
+    "ruleset": [
+     "Flat Rules",
+     "VGC Timer",
+     "Open Team Sheets"
+    ],
+    "id": "gen9championsvgc2026regmd",
+    "gen": 9,
+    "year": 2026,
+    "token": "md",
+    "bo3": false,
+    "bo3_source": "ruleset",
+    "open_team_sheets": "optional",
+    "known": false,
+    "later_than_active": true,
+    "classification": "candidate",
+    "recent_replays": null,
+    "simulatable": false,
+    "collectable": true
+   },
+   {
+    "name": "[Gen 9 Champions] VGC 2026 Reg M-D (Bo3)",
+    "seen_in": [
+     "live"
+    ],
+    "ruleset": [
+     "Flat Rules",
+     "VGC Timer",
+     "Force Open Team Sheets",
+     "Best of = 3"
+    ],
+    "id": "gen9championsvgc2026regmdbo3",
+    "gen": 9,
+    "year": 2026,
+    "token": "md",
+    "bo3": true,
+    "bo3_source": "ruleset",
+    "open_team_sheets": "forced",
+    "known": false,
+    "later_than_active": true,
+    "classification": "candidate",
+    "recent_replays": null,
     "simulatable": false,
     "collectable": true
    }
   ],
   "problems": [
-   "locate a pokemon-showdown checkout: SHOWDOWN_PATH unset and no sibling checkout"
+   "locate a pokemon-showdown checkout: SHOWDOWN_PATH unset and no sibling checkout",
+   "read recent replays https://replay.pokemonshowdown.com/search.json?page=1: HTTP 521",
+   "search replays for gen9championsvgc2026regmc: HTTP 521",
+   "search replays for gen9championsvgc2026regmcbo3: HTTP 521",
+   "search replays for gen9championsvgc2026regmd: HTTP 521",
+   "search replays for gen9championsvgc2026regmdbo3: HTTP 521",
+   "search replays for gen9championsvgc2026regme: HTTP 521",
+   "search replays for gen9championsvgc2026regmebo3: HTTP 521"
   ]
  },
  "counters": {
-  "vgc_regulation_formats_detected": 4,
+  "vgc_regulation_formats_detected": 6,
   "known": 2,
-  "unknown": 2,
-  "candidates": 2,
+  "unknown": 4,
+  "candidates": 4,
   "superseded": 0,
-  "collectable_not_simulatable": 4,
+  "collectable_not_simulatable": 6,
   "replay_only": 0,
-  "problems": 5,
-  "formats_collected": 2,
-  "games_appended": 2501,
-  "stores_written": 0
+  "problems": 12,
+  "formats_collected": 4,
+  "games_appended": 0,
+  "stores_written": 2
  },
  "collected": [
   {
    "format": "gen9championsvgc2026regmc",
    "store": "games.gen9championsvgc2026regmc.jsonl",
    "before": 81017,
-   "after": 82267,
-   "appended": 1250,
-   "ingest_said": "GAP: gen9championsvgc2026regmc — search window oldest 2026-11-25T15:48:23Z is newer than store newest 2026-10-27T14:22:00Z; ~131946 games unreachable (697.44 h unheld at 189 games/h measured over this window's 6.61 h). The pool is rolling; these cannot be re-fetched."
+   "after": 81017,
+   "appended": 0,
+   "ingest_said": "ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmc. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder."
   },
   {
    "format": "gen9championsvgc2026regmcbo3",
    "store": "games.gen9championsvgc2026regmcbo3.jsonl",
    "before": 50452,
-   "after": 51703,
-   "appended": 1251,
-   "ingest_said": "GAP: gen9championsvgc2026regmcbo3 — search window oldest 2026-11-25T02:25:09Z is newer than store newest 2026-10-27T04:09:00Z; ~43456 games unreachable (694.27 h unheld at 63 games/h measured over this window's 19.99 h). The pool is rolling; these cannot be re-fetched."
+   "after": 50452,
+   "appended": 0,
+   "ingest_said": "ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmcbo3. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder."
+  },
+  {
+   "format": "gen9championsvgc2026regmd",
+   "store": "games.gen9championsvgc2026regmd.jsonl",
+   "before": 0,
+   "after": 0,
+   "appended": 0,
+   "ingest_said": "ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmd. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder."
+  },
+  {
+   "format": "gen9championsvgc2026regmdbo3",
+   "store": "games.gen9championsvgc2026regmdbo3.jsonl",
+   "before": 0,
+   "after": 0,
+   "appended": 0,
+   "ingest_said": "ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmdbo3. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder."
   }
  ],
  "reconciled": [
   {
    "store": "games.gen9championsvgc2026regmc.jsonl",
-   "rows": 82267,
-   "before": 82267,
-   "wrote": false,
-   "reason": "shrink refused"
+   "rows": 81017,
+   "before": 81017,
+   "from_gz": 81017,
+   "from_plain": 0,
+   "wrote": true
   },
   {
    "store": "games.gen9championsvgc2026regmcbo3.jsonl",
-   "rows": 51703,
-   "before": 51703,
+   "rows": 50452,
+   "before": 50452,
+   "from_gz": 50452,
+   "from_plain": 0,
+   "wrote": true
+  },
+  {
+   "store": "games.gen9championsvgc2026regmd.jsonl",
+   "rows": 0,
+   "before": 0,
    "wrote": false,
-   "reason": "shrink refused"
+   "reason": "nothing to write"
+  },
+  {
+   "store": "games.gen9championsvgc2026regmdbo3.jsonl",
+   "rows": 0,
+   "before": 0,
+   "wrote": false,
+   "reason": "nothing to write"
   }
  ],
  "problems": [
-  "read games.gen9championsvgc2026regmc.jsonl while reconciling: Cannot create a string longer than 0x1fffffe8 characters",
-  "reconcile games.gen9championsvgc2026regmc.jsonl: would SHRINK 82267 -> 81017; refusing to write",
-  "read games.gen9championsvgc2026regmcbo3.jsonl while reconciling: Cannot create a string longer than 0x1fffffe8 characters",
-  "reconcile games.gen9championsvgc2026regmcbo3.jsonl: would SHRINK 51703 -> 50452; refusing to write",
-  "locate a pokemon-showdown checkout: SHOWDOWN_PATH unset and no sibling checkout"
+  "run durable-ingest.js for gen9championsvgc2026regmc: exit 1; ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmc. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder.",
+  "run durable-ingest.js for gen9championsvgc2026regmcbo3: exit 1; ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmcbo3. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder.",
+  "run durable-ingest.js for gen9championsvgc2026regmd: exit 1; ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmd. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder.",
+  "run durable-ingest.js for gen9championsvgc2026regmdbo3: exit 1; ZERO-GAIN: the search endpoint offered NO ids for gen9championsvgc2026regmdbo3. The replay pool is a rolling ~1,250 per format, so a live format always fills page one. This is the search failing, not a quiet ladder.",
+  "locate a pokemon-showdown checkout: SHOWDOWN_PATH unset and no sibling checkout",
+  "read recent replays https://replay.pokemonshowdown.com/search.json?page=1: HTTP 521",
+  "search replays for gen9championsvgc2026regmc: HTTP 521",
+  "search replays for gen9championsvgc2026regmcbo3: HTTP 521",
+  "search replays for gen9championsvgc2026regmd: HTTP 521",
+  "search replays for gen9championsvgc2026regmdbo3: HTTP 521",
+  "search replays for gen9championsvgc2026regme: HTTP 521",
+  "search replays for gen9championsvgc2026regmebo3: HTTP 521"
  ],
  "by": "engine/next_regulation_ingest.js",
  "source_digests": {
@@ -271,5 +412,5 @@
   "note": "Content, not mtime. A checkout moves an mtime without moving code."
  },
  "note": "Rewritten only when the detection changes. engine/next_regulation_ingest.js runs every six hours; an old `generated` means the answer has not moved, NOT that the check stopped. The run log is the record that it ran.",
- "signature": "{\"formats\":[[\"gen9championsvgc2026regmb\",\"known\",\"live\"],[\"gen9championsvgc2026regmbbo3\",\"known\",\"live\"],[\"gen9championsvgc2026regmc\",\"candidate\",\"live\"],[\"gen9championsvgc2026regmcbo3\",\"candidate\",\"live\"]],\"candidates\":2,\"unknown\":2,\"lagging\":4,\"collected\":2,\"problems\":5}"
+ "signature": "{\"formats\":[[\"gen9championsvgc2026regmb\",\"known\",\"live\"],[\"gen9championsvgc2026regmbbo3\",\"known\",\"live\"],[\"gen9championsvgc2026regmc\",\"candidate\",\"live\"],[\"gen9championsvgc2026regmcbo3\",\"candidate\",\"live\"],[\"gen9championsvgc2026regmd\",\"candidate\",\"live\"],[\"gen9championsvgc2026regmdbo3\",\"candidate\",\"live\"]],\"candidates\":4,\"unknown\":4,\"lagging\":6,\"collected\":4,\"problems\":12}"
 }
